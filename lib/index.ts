@@ -1,10 +1,10 @@
 import * as token from 'token-types';
 import {fromWebStream, type ITokenizer} from 'strtok3';
-import initDebug from 'debug';
+import { createDebug } from 'obug';
 
 import type {ReadableStream as NodeWebReadableStream} from 'node:stream/web';
 
-const debug = initDebug('music-metadata-icy');
+const debug = createDebug('music-metadata-icy');
 
 function cleanString(str: string): string {
 	return str.replace(/\0+$/, '').trim();

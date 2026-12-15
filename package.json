@@ -15,14 +15,13 @@
     "lib/**/*.d.ts"
   ],
   "dependencies": {
-    "debug": "^4.4.1",
+    "obug": "^3.0.0",
     "strtok3": "^10.3.2",
     "token-types": "^6.0.3"
   },
   "devDependencies": {
     "@biomejs/biome": "2.1.2",
     "@types/chai": "^5.2.2",
-    "@types/debug": "^4.1.12",
     "@types/mocha": "^10.0.10",
     "@types/node": "^24.0.14",
     "chai": "^5.2.1",
